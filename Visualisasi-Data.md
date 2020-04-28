@@ -10,3 +10,4 @@ NIM     : 1700016090
 Kelas   : A
 
 ***
+Berikut adalah tampilan projek yang akan dikerjakan.
