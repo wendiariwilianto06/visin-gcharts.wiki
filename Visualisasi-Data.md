@@ -11,4 +11,15 @@ Kelas   : A
 
 ***
 Berikut adalah tampilan projek yang akan dikerjakan.
-![Uploading g1.PNG…]()
+
+![g1](https://user-images.githubusercontent.com/64460650/80504571-7ab87080-899d-11ea-97c6-886d063b072b.PNG)
+
+### Tahap pertama siapkan beberapa Framework berikut :
+* Codeigniter
+* Uikit
+* Google Charts
+
+### Selanjutny install CI (Codeigniter)
+dengan cara
+
+* Download CI [https://codeigniter.com/]
