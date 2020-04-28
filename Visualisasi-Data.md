@@ -11,3 +11,4 @@ Kelas   : A
 
 ***
 Berikut adalah tampilan projek yang akan dikerjakan.
+![Uploading g1.PNG…]()
