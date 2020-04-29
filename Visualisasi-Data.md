@@ -22,4 +22,5 @@ Berikut adalah tampilan projek yang akan dikerjakan.
 ### Selanjutny install CI (Codeigniter)
 dengan cara
 
-* Download (CI) [https://codeigniter.com/]
+* Download [CI](https://codeigniter.com/)
+* Extrak hasil Download dan rubah nama folder menjadi **visin-gcharts**, dan letakkan di dalam folder **xampp/htdocs**.
