@@ -24,3 +24,5 @@ dengan cara
 
 * Download [CI](https://codeigniter.com/)
 * Extrak hasil Download dan rubah nama folder menjadi **visin-gcharts**, dan letakkan di dalam folder **xampp/htdocs**.
+
+![g2](https://user-images.githubusercontent.com/64460650/80557242-76716f00-8a00-11ea-9f85-55249c49be94.PNG)
