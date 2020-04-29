@@ -22,4 +22,4 @@ Berikut adalah tampilan projek yang akan dikerjakan.
 ### Selanjutny install CI (Codeigniter)
 dengan cara
 
-* Download CI [https://codeigniter.com/]
+* Download (CI) [https://codeigniter.com/]
