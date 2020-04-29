@@ -33,3 +33,5 @@ dengan cara berikut :
 * Download [Uikit](https://getuikit.com/)
 * Tambahkan folder baru dengan nama **vendor** didalam folder **visin-gcharts**
 * Pindahkan folder **css** dan **js** dari Uikit ke dalam folder **vendor/uikit**
+
+![g3](https://user-images.githubusercontent.com/64460650/80558649-57291080-8a05-11ea-9f30-62ddeafaec82.PNG)
