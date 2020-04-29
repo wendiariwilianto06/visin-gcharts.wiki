@@ -30,4 +30,6 @@ dengan cara berikut :
 ### Install Uikit
 dengan cara berikut :
 
-Download [Uikit](https://getuikit.com/)
+* Download [Uikit](https://getuikit.com/)
+* Tambahkan folder baru dengan nama **vendor** didalam folder **visin-gcharts**
+* Pindahkan folder **css** dan **js** dari Uikit ke dalam folder **vendor/uikit**
