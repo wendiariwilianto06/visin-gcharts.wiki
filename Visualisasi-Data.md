@@ -89,3 +89,6 @@ _fungsi dari kode-kode diatas :_
 * **if(isset($result[$row->Region]) == false)** berfungsi sebagai pengecekan variabel hasil dari data row region.
 * **$keys=array_keys($result);** berfungsi untuk membuat variabel hasil
 * **$tabs=[ ['Region','Units'] ];** berfungsi untuk konversi dalam format tabulasi
+
+**Membuat View visin.php**
+
