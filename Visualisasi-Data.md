@@ -92,3 +92,7 @@ _fungsi dari kode-kode diatas :_
 
 **Membuat View visin.php**
 
+![g14](https://user-images.githubusercontent.com/64460650/80671263-8ad26c00-8ad3-11ea-8bdb-3da07a79d9aa.PNG)
+
+**Menentukan Letak**
+
