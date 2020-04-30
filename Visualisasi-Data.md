@@ -141,6 +141,15 @@ _Pada pemvisualisasian pada Produk Terlaris, tidak jauh berbeda dalam penggunaan
 
 **Berikut adalah Output dari produk terlaris**
 
+![g22](https://user-images.githubusercontent.com/64460650/80687249-38557780-8af4-11ea-83df-48e878918aac.PNG)
 
+***
+### 4. Memvisualisasikan Penjualan Bulanan
+
+![g10](https://user-images.githubusercontent.com/64460650/80669313-47293380-8ace-11ea-9beb-4ea127c3b0cf.PNG)
+
+_berikut adalah tahapan-Nya_
+
+**Menambuat Controller visin.php**
 
 
