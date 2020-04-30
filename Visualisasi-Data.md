@@ -126,3 +126,21 @@ Kode diatas sama fungsinya seperti pada tahapan region diatas, hanya saja beda d
 
 **Menentukan Letak**
 
+![g20](https://user-images.githubusercontent.com/64460650/80686161-7fdb0400-8af2-11ea-8c66-30492986a59b.PNG)
+
+**Berikut adalah hasil Output-Nya**
+
+![g21](https://user-images.githubusercontent.com/64460650/80686177-87021200-8af2-11ea-9daa-79467029e3e6.PNG)
+
+***
+### 3. Memvisualisasikan Produk Terlaris
+
+![g9](https://user-images.githubusercontent.com/64460650/80669297-3d073500-8ace-11ea-8012-68d61cfeb55d.PNG)
+
+_Pada pemvisualisasian pada Produk Terlaris, tidak jauh berbeda dalam penggunaan koding pada tahap diatas_
+
+**Berikut adalah Output dari produk terlaris**
+
+
+
+
