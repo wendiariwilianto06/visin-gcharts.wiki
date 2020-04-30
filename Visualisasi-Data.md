@@ -63,7 +63,7 @@ dengan cara berikut :
 ## Tahapan pengerjaan
 Dari data JSON yang sudah ada.
 
-### 1. Visualisasi Data penjualan berdasarkan Region
+### 1. Memfisualisasikan Data penjualan berdasarkan Region
 
 ![g7](https://user-images.githubusercontent.com/64460650/80669235-13e6a480-8ace-11ea-822d-3a5e54728f08.PNG)
 
@@ -99,3 +99,10 @@ _fungsi dari kode-kode diatas :_
 ![g15](https://user-images.githubusercontent.com/64460650/80671468-1f3cce80-8ad4-11ea-969e-78bfb4383281.PNG)
 
 **Berikut adalah Output dari Visualisasi Data Penjualan Berdasarkan Region**
+
+![g16](https://user-images.githubusercontent.com/64460650/80671703-e5b89300-8ad4-11ea-99b3-affcff0d1b87.PNG)
+
+### 2. Memfisualisasikan Data Penjualan Berdasarkan Sales.
+
+![g8](https://user-images.githubusercontent.com/64460650/80669279-311b7300-8ace-11ea-810e-01c570aab834.PNG)
+
