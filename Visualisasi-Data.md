@@ -69,3 +69,11 @@ Dari data JSON yang sudah ada.
 
 berikut tahapanya :
 * Membuat controller Visin.php
+
+![g11](https://user-images.githubusercontent.com/64460650/80669867-a176c400-8acf-11ea-99c7-5bbff47a11d6.PNG)
+
+* $dataUrl=base_url('assets/sales.json'); berfungsi untuk menghubungkan data.json
+* Variabel $dataStringJson dan $dataJson : berfungsi untuk pembacaan data
+* $data=$dataJson[2]->data; berfungsi untuk mengambil data row [2]
+* $output['region']=$this->region($data); digunakan untuk memanggil fungsi region()
+* $this->load->view('visin',$output); berfungsi untuk mengrim variabel output ke view
