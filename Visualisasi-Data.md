@@ -40,4 +40,25 @@ dengan cara berikut :
 
 * untuk memanggil css dan js pada Uikit kita perlu menambahkan code berikut pada file **application/views/visin.php**
 
+Code untuk css
 
+![g4](https://user-images.githubusercontent.com/64460650/80667184-a2582780-8ac8-11ea-9fd7-b45ec43006a8.PNG)
+
+Code untuk js
+
+![g5](https://user-images.githubusercontent.com/64460650/80667207-aedc8000-8ac8-11ea-8bcd-6b88ab756269.PNG)
+
+### Install Google Charts 
+dengan cara berikut :
+
+* Tambahkan code **<script type="text/javascript" src="https://www.gstatic.com/charts/loader.js"></script>** pada file **application/views/visin.php**
+
+### Persiapkan data JSON
+* Buatlah folder baru pada **visin-gcharts** dengan nama **assets**, dan simpan file JSON didalamnya.
+
+
+***
+
+
+## Tahapan pengerjaan
+Dari data JSON yang sudah ada.
