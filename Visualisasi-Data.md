@@ -35,3 +35,9 @@ dengan cara berikut :
 * Pindahkan folder **css** dan **js** dari Uikit ke dalam folder **vendor/uikit**
 
 ![g3](https://user-images.githubusercontent.com/64460650/80558649-57291080-8a05-11ea-9f30-62ddeafaec82.PNG)
+
+* selanjutnya mengubah kode **$autoload['helper']=array()** pada file **application/config/autoload.php** menjadi kode berikut **$autoload['helper']=array('url')** 
+
+* untuk memanggil css dan js pada Uikit kita perlu menambahkan code berikut pada file **application/views/visin.php**
+  > <link rel="stylesheet" href="<?php echo base_url('vendor/uikit/css/'); ?>uikit.css">
+
