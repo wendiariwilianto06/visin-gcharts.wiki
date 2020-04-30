@@ -79,7 +79,7 @@ berikut tahapanya :
 * **$output['region']=$this->region($data);**   digunakan untuk memanggil fungsi region()
 * **$this->load->view('visin',$output);**   berfungsi untuk mengrim variabel output ke view
 
-**Menambahkan Fungsi Region**
+**Menambahkan Function Region**
 
 ![g13](https://user-images.githubusercontent.com/64460650/80670547-5a89ce00-8ad1-11ea-9baa-a1f0e7195732.PNG)
 
@@ -112,5 +112,7 @@ _Berikut tahapanya :_
 
 **Membuat Controller Visin.php**
 
+![g17](https://user-images.githubusercontent.com/64460650/80684349-bd8a5d80-8aef-11ea-8e2d-1554401bf516.PNG)
 
+**Menambahkan function Sales**
 
