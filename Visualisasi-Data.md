@@ -96,3 +96,6 @@ _fungsi dari kode-kode diatas :_
 
 **Menentukan Letak**
 
+![g15](https://user-images.githubusercontent.com/64460650/80671468-1f3cce80-8ad4-11ea-969e-78bfb4383281.PNG)
+
+**Berikut adalah Output dari Visualisasi Data Penjualan Berdasarkan Region**
