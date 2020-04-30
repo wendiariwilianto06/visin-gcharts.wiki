@@ -68,12 +68,15 @@ Dari data JSON yang sudah ada.
 ![g7](https://user-images.githubusercontent.com/64460650/80669235-13e6a480-8ace-11ea-822d-3a5e54728f08.PNG)
 
 berikut tahapanya :
-* Membuat controller Visin.php
 
-![g11](https://user-images.githubusercontent.com/64460650/80669867-a176c400-8acf-11ea-99c7-5bbff47a11d6.PNG)
+**Membuat controller Visin.php**
+
+![g12](https://user-images.githubusercontent.com/64460650/80670238-92dcdc80-8ad0-11ea-917d-d90e92db234e.PNG)
 
 * **$dataUrl=base_url('assets/data_row.json');**   berfungsi untuk menghubungkan data.json
 * Variabel **$dataStringJson** dan **$dataJson** :   berfungsi untuk pembacaan data
 * **$data=$dataJson[2]->data;**   berfungsi untuk mengambil data row [2]
 * **$output['region']=$this->region($data);**   digunakan untuk memanggil fungsi region()
 * **$this->load->view('visin',$output);**   berfungsi untuk mengrim variabel output ke view
+
+**Menambahkan Fungsi Region**
