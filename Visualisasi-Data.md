@@ -62,3 +62,10 @@ dengan cara berikut :
 
 ## Tahapan pengerjaan
 Dari data JSON yang sudah ada.
+
+### 1. Visualisasi Data penjualan berdasarkan Region
+
+![g7](https://user-images.githubusercontent.com/64460650/80669235-13e6a480-8ace-11ea-822d-3a5e54728f08.PNG)
+
+berikut tahapanya :
+* Membuat controller Visin.php
