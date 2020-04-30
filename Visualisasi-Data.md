@@ -156,5 +156,15 @@ _berikut adalah tahapan-Nya_
 
 **Menambahkan Funtion Bulanan**
 
+![g25](https://user-images.githubusercontent.com/64460650/80689543-b7987a80-8af7-11ea-85fe-653fad16d1a4.PNG)
 
+berikut adalah beberapa keterangan dari fungsi koding diatas :
 
+* **var $time, $bulan, $tahun** : Berfungsi untuk mengambil data tanggal
+* **if(isset($result[$tahun]) == false){$result[$tahun][$bulan]=$row->Units;}** berfungsi untuk menentukan data yang akan ditampilkan
+* **$tabs=[ ['Bulan'] ]; **berfungsi untuk membuat data inisial
+* **foreach($keys as $row){array_push($tabs[0],(string)$row);}** berfungsi untuk menambahkan header data sesuai dengan tahun yang ditemukan.
+* **$bulan=['Jan','Feb','Mar','Apr','Mei','Jun','Jul','Agu','Sep','Okt','Nop','Des'];** berfungsi untuk membuat data bulan dalam satu tahun
+* **for($i=1; $i<=12; $i++) { $dt=[$bulan[$i-1]]; foreach($keys as $row) { array_push($dt,(int)$result[$row][$i]); } array_push($tabs,$dt); }** berfungsi untuk memasukkan data penjualan bulanan kedalam tabulasi
+
+**Membuat Views visin.php**
