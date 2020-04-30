@@ -1,4 +1,4 @@
-## Visualisai Data menggunakan Codeigniter, Uikit dan Google Charts.
+## Visualisasi Data menggunakan Codeigniter, Uikit dan Google Charts.
 
 _Tugas Ujian Tengah Semester (UTS)_
 
