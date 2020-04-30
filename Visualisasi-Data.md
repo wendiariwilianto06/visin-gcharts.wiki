@@ -152,4 +152,9 @@ _berikut adalah tahapan-Nya_
 
 **Menambuat Controller visin.php**
 
+![g23](https://user-images.githubusercontent.com/64460650/80689269-43f66d80-8af7-11ea-8c8a-b52ee8249ea3.PNG)
+
+**Menambahkan Funtion Bulanan**
+
+
 
