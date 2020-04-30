@@ -116,3 +116,13 @@ _Berikut tahapanya :_
 
 **Menambahkan function Sales**
 
+![g18](https://user-images.githubusercontent.com/64460650/80685294-2aeabe00-8af1-11ea-9799-3f0e54f30832.PNG)
+
+**Membuat View visin.php **
+
+![g19](https://user-images.githubusercontent.com/64460650/80685337-448c0580-8af1-11ea-965a-127276b404d2.PNG)
+
+Kode diatas sama fungsinya seperti pada tahapan region diatas, hanya saja beda dalam output yang dihasilkan.
+
+**Menentukan Letak**
+
