@@ -168,3 +168,9 @@ berikut adalah beberapa keterangan dari fungsi koding diatas :
 * **for($i=1; $i<=12; $i++) { $dt=[$bulan[$i-1]]; foreach($keys as $row) { array_push($dt,(int)$result[$row][$i]); } array_push($tabs,$dt); }** berfungsi untuk memasukkan data penjualan bulanan kedalam tabulasi
 
 **Membuat Views visin.php**
+
+![g26](https://user-images.githubusercontent.com/64460650/80690413-fa0e8700-8af8-11ea-88aa-0be98f58a8a5.PNG)
+
+**Berikut adalah Output pada Penjualan Bulanan**
+
+![g27](https://user-images.githubusercontent.com/64460650/80690463-085ca300-8af9-11ea-93dd-138f7be60b14.PNG)
