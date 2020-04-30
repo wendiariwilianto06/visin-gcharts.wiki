@@ -39,5 +39,5 @@ dengan cara berikut :
 * selanjutnya mengubah kode **$autoload['helper']=array()** pada file **application/config/autoload.php** menjadi kode berikut **$autoload['helper']=array('url')** 
 
 * untuk memanggil css dan js pada Uikit kita perlu menambahkan code berikut pada file **application/views/visin.php**
-  > <link rel="stylesheet" href="<?php echo base_url('vendor/uikit/css/'); ?>uikit.css">
+
 
