@@ -80,3 +80,12 @@ berikut tahapanya :
 * **$this->load->view('visin',$output);**   berfungsi untuk mengrim variabel output ke view
 
 **Menambahkan Fungsi Region**
+
+![g13](https://user-images.githubusercontent.com/64460650/80670547-5a89ce00-8ad1-11ea-9baa-a1f0e7195732.PNG)
+
+_fungsi dari kode-kode diatas :_
+
+* **$result=array();** berfungsi untuk membuat variabel hasil (result) dengan data array
+* **if(isset($result[$row->Region]) == false)** berfungsi sebagai pengecekan variabel hasil dari data row region.
+* **$keys=array_keys($result);** berfungsi untuk membuat variabel hasil
+* **$tabs=[ ['Region','Units'] ];** berfungsi untuk konversi dalam format tabulasi
